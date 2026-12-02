@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    Q8_OIL_LEVEL_WARN: 1.1664
+    Q8_EOT_ECM: 18.5
   response: 7E8056211BD0B64
 - expected_values:
-    Q8_OIL_LEVEL_WARN: 1.3328
+    Q8_EOT_ECM: 60.1
   response: 7E8056211BD0D04
 - expected_values:
-    Q8_OIL_LEVEL_WARN: 1.4296
+    Q8_EOT_ECM: 84.3
   response: 7E8056211BD0DF6
 - expected_values:
-    Q8_OIL_LEVEL_WARN: 1.4364
+    Q8_EOT_ECM: 86
   response: 7E8056211BD0E07
