@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     Q8_ECT_RAD_OUT_2: null
   response: 7E80562109B0002
+- expected_values:
+    Q8_ECT_RAD_OUT_2: null
+  response: 7E80562109B0003
