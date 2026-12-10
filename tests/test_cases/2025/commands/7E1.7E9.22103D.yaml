@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     Q8_ODO_7E1_2: 1525
   response: 7E90662103D0005F5
+- expected_values:
+    Q8_ODO_7E1_2: 1944
+  response: 7E90662103D000798

@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     Q8_ODO_MILEAGE_HR: 1525.499
   response: 77E076222B8001746FB
+- expected_values:
+    Q8_ODO_MILEAGE_HR: 1944.049
+  response: 77E076222B8001DA9F1
