@@ -271,7 +271,7 @@
   "signals": [
     {"id": "Q8_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 16, "max": 799, "mul": 12207, "div": 1000000, "nullmax": 399.98, "unit": "percent" }, "name": "Brake pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "105E"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "105E"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024], "from": 2027 },
   "signals": [
     {"id": "Q8_PQ35_BAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "nullmin": 0, "unit": "volts" }, "name": "Battery voltage variant"}
   ]},
