@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.222104
 test_cases:
 - expected_values:
-    Q8_ATF_T: 12
-  response: '7E90462210434'
+    Q8_ATF_T: 7
+  response: 7E9046221042F
 - expected_values:
     Q8_ATF_T: 94
   response: '7E90462210486'
